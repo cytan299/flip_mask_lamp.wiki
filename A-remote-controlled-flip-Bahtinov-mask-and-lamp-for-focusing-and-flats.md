@@ -1,3 +1,7 @@
 ![power distribution unit](https://github.com/cytan299/flip_mask_lamp/blob/master/pics/IMG_1873.jpg)
 
 I got a little tired of getting my butt off my couch many times during an imaging session to place my Bahtinov mask on my FSQ106 to check focusing. This irritation finally motivated (forced) me to do something about it: I wanted a remote controlled flip mask so that I could just stay in the house for the entire imaging session.
+
+After a quick check on the web, I found that the only commercial source for flip masks and lamps are made by [Alnitak](
+http://www.optecinc.com/astronomy/catalog/alnitak/index.htm). Unfortunately, the price for a pair of flip mask and lamp are very expensive: they will set me back by about $1000! My thoughts then went onto designing my own. A quick sketch of my ideas showed that I can make a pair for about half the price! In fact, it turned out to cost about $700 that included fixing mistakes. If the work was error free, it would have cost around $400. You can see the cost break down
+in the [bill of materials](https://github.com/cytan299/flip_mask_lamp/tree/master/bom).
