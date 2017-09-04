@@ -47,7 +47,7 @@ I used the 6 channel [Maestro](https://www.pololu.com/product/1350) servo contro
 
 I have written a simple Python script to control the system. The required Python version is 3.
 
-This [python library](https://github.com/FRC4564/Maestro/) is used by
+This [Maestro python library](https://github.com/FRC4564/Maestro/) is used by
 the _flipit.py_ programme to talk to the
 [Pololu Maestro](https://www.pololu.com/product/1350).
 
@@ -76,6 +76,17 @@ Help is always available
 python flipit.py -h
 ```
 
+# Copyright
+All the software, documentation, hardware that I have written is
+copyright 2017 C.Y. Tan.
+
+All software is released under GPLv3
+
+All documentation is released under Creative Commons
+Attribution-ShareAlike 3.0 Unported License or GNU Free
+Documentation License, Version 1.3
+
+All hardware is released under CERN Hardware Open License v1.2
 
 
 
