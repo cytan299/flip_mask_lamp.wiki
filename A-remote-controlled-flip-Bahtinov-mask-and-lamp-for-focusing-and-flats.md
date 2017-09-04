@@ -22,6 +22,17 @@ The structural material that I chose for building the flip mask and lamp is most
 
 ### Control design
 
+Since the design required a flip mask and lamp pair, it was natural for me to select the master and slave paradigm. I chose the master controller to control the Bahtinov mask and used the following in the controller:
+* A servo controller made by Pololu called the [Maestro](https://www.pololu.com/product/1350).
+* A servo that rotates greater than 270
+degrees: the [Feetech FR5311M](http://www.feetechrc.com/product/continuous-rotation-servo/two-working-mode-digital-programmable-metal-gears-servo-fr5311m/).
+* A [sprocket and chain system](https://www.servocity.com/0-1227-pitch-nylon-servo-sprockets) for connecting the servo to the mask and lamp.
+* Interlock switches to indicate where the mask or lamp is
+  * A mechanical lever switch
+  * A Hall switch
+* A lamp made from an [electroluminescent panel with dimmer and power inverter](https://knema.com/collections/electroluminescent-el-panels/products/electroluminescent-panel-split-electrode-type-blue-green-or-white-includes-power-supply-and-dimming-inverter).
+
+
 
 
 
