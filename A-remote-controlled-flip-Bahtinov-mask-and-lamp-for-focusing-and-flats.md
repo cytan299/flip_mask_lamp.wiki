@@ -20,9 +20,10 @@ I made the following design decisions so that both the cost of materials and the
 
 The structural material that I chose for building the flip mask and lamp is mostly 3 mm thick black acrylic. I have used this type of material in the past for my other projects and although can be quite brittle if not handled properly, 3 mm thick acrylic is strong, light and cheap enough for this type of structure. The structure is made by cementing the parts laser cut parts together. The laser cut design can be found in the [Ponoko](https://github.com/cytan299/flip_mask_lamp/tree/master/ponoko) directory.
 
-### Control design
+### Controller design
 
-Since the design required a flip mask and lamp pair, it was natural for me to select the master and slave paradigm. I chose the master controller to control the Bahtinov mask and used the following in the controller:
+Since the design required a flip mask and lamp pair, it was natural for me to select the master and slave paradigm. I chose the master controller to control the Bahtinov mask and the slave to control the lamp.  The principal parts used in the design are as follows:
+
 * A servo controller made by Pololu called the [Maestro](https://www.pololu.com/product/1350).
 * A servo that rotates greater than 270
 degrees: the [Feetech FR5311M](http://www.feetechrc.com/product/continuous-rotation-servo/two-working-mode-digital-programmable-metal-gears-servo-fr5311m/).
