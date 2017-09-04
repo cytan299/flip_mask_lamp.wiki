@@ -33,6 +33,17 @@ degrees: the [Feetech FR5311M](http://www.feetechrc.com/product/continuous-rotat
   * A Hall switch
 * A lamp made from an [electroluminescent panel with dimmer and power inverter](https://knema.com/collections/electroluminescent-el-panels/products/electroluminescent-panel-split-electrode-type-blue-green-or-white-includes-power-supply-and-dimming-inverter).
 
+## Building
+
+An [assembly manual](https://github.com/cytan299/flip_mask_lamp/tree/master/howto) is available that highlights the important steps in the manufacture of the controllers. However, the more obvious steps have been excluded.
+
+There are electronics to be built as well. The Eagle files for building the master and slave controllers are in the [eagle](https://github.com/cytan299/flip_mask_lamp/tree/master/eagle) directory.
+
+## Maestro servo controller
+
+I used the 6 channel [Maestro](https://www.pololu.com/product/1350) servo controller to save effort on both the electronic and software design. If you plan to run this system on a _Mac OSX Sierra_, the firmware on the controller must be at least version 1.03. See this [link](See https://www.pololu.com/docs/0J40/4.f).
+
+
 
 
 
