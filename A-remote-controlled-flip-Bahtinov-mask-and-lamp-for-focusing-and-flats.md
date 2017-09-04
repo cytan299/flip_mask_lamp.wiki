@@ -12,9 +12,16 @@ Here is a movie demonstration of how my flip mask and lamp works
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/KrSrh4rIldk/0.jpg)](https://youtu.be/KrSrh4rIldk
 "Remote Controlled Flip Bahtinov Mask & Flip Lamp")
 
-## Design
+## Design discussion
+
+I made the following design decisions so that both the cost of materials and the software investments were low. 
+
+### Structural design
 
 The structural material that I chose for building the flip mask and lamp is mostly 3 mm thick black acrylic. I have used this type of material in the past for my other projects and although can be quite brittle if not handled properly, 3 mm thick acrylic is strong, light and cheap enough for this type of structure. The structure is made by cementing the parts laser cut parts together. The laser cut design can be found in the [Ponoko](https://github.com/cytan299/flip_mask_lamp/tree/master/ponoko) directory.
+
+### Control design
+
 
 
 
