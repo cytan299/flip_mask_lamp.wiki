@@ -54,6 +54,27 @@ the _flipit.py_ programme to talk to the
 For convenience, the _maestro.py_ library is distributed with
 _flipit.py_.
 
+### Installation
+
+Just copy the entire _flipit_ directory to a user directory.
+
+### Executing flipit.py
+
+```
+python flipit.py
+```
+By default the serial port _flipit.py_ defaults to is
+* _COM3_ on Win10.
+* _/dev/cu.usbmodem00183281_ on Mac OS X Sierra.
+
+Other serial ports can be specified as an argument.
+```
+python flipit.py [SERIAL_PORT]
+```
+Help is always available
+```
+python flipit.py -h
+```
 
 
 
