@@ -43,6 +43,19 @@ There are electronics to be built as well. The Eagle files for building the mast
 
 I used the 6 channel [Maestro](https://www.pololu.com/product/1350) servo controller to save effort on both the electronic and software design. If you plan to run this system on a _Mac OSX Sierra_, the firmware on the controller must be at least version 1.03. See this [link](See https://www.pololu.com/docs/0J40/4.f).
 
+## Software control
+
+I have written a simple Python script to control the system. The required Python version is 3.
+
+This [python library](https://github.com/FRC4564/Maestro/) is used by
+the _flipit.py_ programme to talk to the
+[Pololu Maestro](https://www.pololu.com/product/1350).
+
+For convenience, the _maestro.py_ library is distributed with
+_flipit.py_.
+
+
+
 
 
 
