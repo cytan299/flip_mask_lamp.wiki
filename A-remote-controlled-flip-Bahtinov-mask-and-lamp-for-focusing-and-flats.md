@@ -5,3 +5,11 @@ I got a little tired of getting my butt off my couch many times during an imagin
 After a quick check on the web, I found that the only commercial source for flip masks and lamps are made by [Alnitak](
 http://www.optecinc.com/astronomy/catalog/alnitak/index.htm). Unfortunately, the price for a pair of flip mask and lamp are very expensive: they will set me back by about $1000! My thoughts then went onto designing my own. A quick sketch of my ideas showed that I can make a pair for about half the price! In fact, it turned out to cost about $700 that included fixing mistakes. If the work was error free, it would have cost around $400. You can see the cost break down
 in the [bill of materials](https://github.com/cytan299/flip_mask_lamp/tree/master/bom).
+
+Note: The reason why I wanted a mask and lamp pair is because of balance. IMO, it is rather odd to have only one device mounted on one side the scope that causes an immediate imbalance.
+
+Here is a movie demonstration of how my flip mask and lamp works
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/KrSrh4rIldk/0.jpg)](https://youtu.be/KrSrh4rIldk
+"Remote Controlled Flip Bahtinov Mask & Flip Lamp")
+
+
