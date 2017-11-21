@@ -32,6 +32,7 @@ degrees: the [Feetech FR5311M](http://www.feetechrc.com/product/continuous-rotat
   * A mechanical lever switch
   * A Hall switch
 * A lamp made from an [electroluminescent panel with dimmer and power inverter](https://knema.com/collections/electroluminescent-el-panels/products/electroluminescent-panel-split-electrode-type-blue-green-or-white-includes-power-supply-and-dimming-inverter).
+* I wasn't too happy with the spectrum of the EL panel and had to add colour filters so that the RGB components were balanced.
 
 ## Building
 
